@@ -14,7 +14,7 @@ Here are instructions for resizing images in bulk.
 Select the file format for the converted images.
 Select the _Advanced_ button for additional settings for conversion (explained below).
     * **Section B**: Use the top area for selecting the images to be converted, then add them
-to the below area using the _Add_ or _Add all_ buttons.
+to the bottom area using the _Add_ or _Add all_ buttons.
     * **Section C**: Select the location where the converted images will be saved. When all selections have been made, click _Start Batch_ to begin the conversion.
 ![IrfanView Batch Conversion window](https://z69vgq.ch.files.1drv.com/y4mWCB-AJu_rjKYcDFwI5qc-gS9a3b3b8r3C1WWegjWvjeUd4C3ZuKJzsslferYoxpXcIFGzKmiVmbpQukelC0hfnWE5ufkCYcZqgO1npAysrVxsvvhn4MNQ1guJ0gYB624YswLwbY5jXD4SjwBPFzoWFccqaQ9k66M1DH_Pi69349zgsh6Ldph_I4Tsf-w8HjpBHD1hqYeu_hE8zm9DzXYLw?width=2000&height=1300&cropmode=none)  
 
