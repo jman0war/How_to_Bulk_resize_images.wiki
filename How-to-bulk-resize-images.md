@@ -10,7 +10,7 @@ Here are instructions for resizing images in bulk.
 2. Launch IrfanView
 3. Click _**File**_ then _**Batch Conversion/Rename**_
      This opens to a window with options for bulk converting images:
-    * **Section A:** Select the option to convert images, rename images or both.
+    * **Section A:** Select the option to convert images.
 Select the file format for the converted images.
 Select the _Advanced_ button for additional settings for conversion (explained below).
     * **Section B**: Use the top area for selecting the images to be converted, then add them
