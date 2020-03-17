@@ -1,5 +1,6 @@
 # Description
-Here are instructions for resizing images in bulk using IrfanView, a freeware program for Windows.
+Here are instructions for resizing images in bulk using IrfanView, a freeware program for Windows.  
+[Click here for PDF instructions](https://1drv.ms/b/s!An4TIiBt2x9fmHsc_KOzSBUuXgRS?e=mWjmVJ).
 
 # Prerequisites
 * You'll  need a computer running Windows.
