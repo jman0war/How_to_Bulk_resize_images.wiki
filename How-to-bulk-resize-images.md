@@ -23,7 +23,7 @@ Select the _Advanced_ button for additional settings for conversion.
     * Resize images by inputting the desired size within the field at left and click _OK_.
     * Review any additional settings in this window that may be relevant to your needs.
     ![IrfanView Advanced conversion](https://zq9vgq.ch.files.1drv.com/y4mIbxg0b2CfcVUyn2Nwgqv74EmDpEQ3_ELwHfWe9oK5ez4AL4tLOWaJWbimhVGFIh7QqLX9xapV7WqZWKvm29WX-RlG2_AJThSlWe1Q-9P5qvc7hlWRZ9CNVehwTxdyaFMyiBByzUqpAdbAKVxocwefPoIW2Lmx_IcYB_QFBNpz5gotwpnuxuZGxIWAzl_alOYHYn1erjWwW119mNaMc83ZA?width=2000&height=1300&cropmode=none)
-5. After you've resized the images review them for quality.
+5. After the images have been resized, review them for quality.
     
 
 
