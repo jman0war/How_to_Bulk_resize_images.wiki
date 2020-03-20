@@ -20,10 +20,10 @@ Select the _Advanced_ button for additional settings for conversion.
 ![IrfanView Batch Conversion window](https://z69vgq.ch.files.1drv.com/y4mWCB-AJu_rjKYcDFwI5qc-gS9a3b3b8r3C1WWegjWvjeUd4C3ZuKJzsslferYoxpXcIFGzKmiVmbpQukelC0hfnWE5ufkCYcZqgO1npAysrVxsvvhn4MNQ1guJ0gYB624YswLwbY5jXD4SjwBPFzoWFccqaQ9k66M1DH_Pi69349zgsh6Ldph_I4Tsf-w8HjpBHD1hqYeu_hE8zm9DzXYLw?width=2000&height=1300&cropmode=none)  
 
 4. Use the **_Advanced_** button for additional settings.
-    * Input your desired image size within the field at left and click _OK_.
-    * Review any additional settings that may be relevant to your needs.
+    * Resize images by inputting the desired size within the field at left and click _OK_.
+    * Review any additional settings in this window that may be relevant to your needs.
     ![IrfanView Advanced conversion](https://zq9vgq.ch.files.1drv.com/y4mIbxg0b2CfcVUyn2Nwgqv74EmDpEQ3_ELwHfWe9oK5ez4AL4tLOWaJWbimhVGFIh7QqLX9xapV7WqZWKvm29WX-RlG2_AJThSlWe1Q-9P5qvc7hlWRZ9CNVehwTxdyaFMyiBByzUqpAdbAKVxocwefPoIW2Lmx_IcYB_QFBNpz5gotwpnuxuZGxIWAzl_alOYHYn1erjWwW119mNaMc83ZA?width=2000&height=1300&cropmode=none)
-5. Review the resized images for quality.
+5. After you've resized the images review them for quality.
     
 
 
